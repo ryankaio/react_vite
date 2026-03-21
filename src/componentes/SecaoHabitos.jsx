@@ -1,9 +1,9 @@
 import { Children } from "react";
 
-function SecaoHabitos({titulo, Children}) {
+function SecaoHabitos({nome, Children}) {
     return(
         <section>
-            <h2>{titulo}</h2>
+            <h2>{nome}</h2>
             <div className="lista-habitos">
                 {Children}
             </div>
